@@ -43,5 +43,5 @@ In order to enable it:
 - Install intel-media-driver(this is the driver which is recommend although there is another driver called `intel-libva-driver` which supports a different API called vdpau)
 - The problem should be gone. For Firefox, you would have to manually enable some of the settings. To do that, refer to <a href="https://wiki.archlinux.org/title/Firefox#Hardware_video_acceleration">Hardware Video acceleration in Firefox</a>
 6. Screen tearing in steam and bad performance:
-<b>This iss coverd in one section as both of them are solved by the same solution</b>
+<b>This is covered in one section as both of them are solved by the same solution</b>
 - This problem is caused due to another driver for a gpu which you don't have being present, for example you don't have an AMD gpu but the package amdvlk is installed or you don't have a nvidia card but the package nvidia and nvidia-utils is installed. To solve this problem, remove the package which shouldn't be present
