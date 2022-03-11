@@ -54,5 +54,4 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
 - If the above solution doesn't fix the problem, you can try to find its root by : 
                  <br>1. Editing the grub entry by pressing 'e' on the kernel entry.
                  <br>2. Removing 'quiet splash' and replacing it with 'text'.
-                 <br>3. Reboot. There should be debug messages visible on the screen, from there you should be able to solve the problem          
-by either doing it yourself or opening a new issue with the output attached.
+                 <br>3. Reboot. There should be debug messages visible on the screen, from there you should be able to solve the problem by either doing it yourself or opening a new issue with the output attached.
