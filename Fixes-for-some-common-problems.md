@@ -55,3 +55,10 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
                  <br>1. Editing the grub entry by pressing 'e' on the kernel entry.
                  <br>2. Removing 'quiet splash' and replacing it with 'text'.
                  <br>3. Reboot. There should be debug messages visible on the screen, from there you should be able to solve the problem by either doing it yourself or opening a new issue with the output attached.
+
+<b><h3>Input lag and fps not locked to refresh rate in some applications</h3></b>
+- The following issue is caused due to video-intel drivers being installed. To fix it:
+          <br>1. Remove video-intel driver
+          <br>2. Enable intel early KMS start by adding `i915` in mkinitpcio.conf's module parameters. Also enable nvidia early kms start(<a href="https://wiki.archlinux.org/title/NVIDIA#DRM_kernel_mode_setting">ArchWiki</a>) optionally.
+          <br>3. Remove any config files such as 20-intel.conf in /etc/X11/xorg.conf.d.
+          <br>4. Reboot
