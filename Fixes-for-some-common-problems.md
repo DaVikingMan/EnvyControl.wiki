@@ -62,3 +62,4 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
           <br>2. Enable intel early KMS start by adding `i915` in mkinitpcio.conf's module parameters. Also enable nvidia early kms start(<a href="https://wiki.archlinux.org/title/NVIDIA#DRM_kernel_mode_setting">ArchWiki</a>) optionally.
           <br>3. Remove any config files such as 20-intel.conf in /etc/X11/xorg.conf.d.
           <br>4. Reboot
+<br><br>The following will make it so that the modesettings driver is used instead of video-intel drivers, due to it causing issues when switched to nvidia or hybrid mode and also provides better performance.
