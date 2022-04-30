@@ -57,9 +57,7 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
                  <br>3. Reboot. There should be debug messages visible on the screen, from there you should be able to solve the problem by either doing it yourself or opening a new issue with the output attached.
 
 <b><h3>Input lag and fps not locked to refresh rate in some applications</h3></b>
-- The following issue is caused due to video-intel drivers being installed. To fix it:
-          <br>1. Remove video-intel driver
-          <br>2. Enable intel early KMS start by adding `i915` in mkinitpcio.conf's module parameters. Also enable nvidia early kms start(<a href="https://wiki.archlinux.org/title/NVIDIA#DRM_kernel_mode_setting">ArchWiki</a>) optionally.
-          <br>3. Remove any config files such as 20-intel.conf in /etc/X11/xorg.conf.d.
-          <br>4. Reboot
-<br><br>The following will make it so that the modesettings driver is used instead of video-intel drivers, due to it causing issues when switched to nvidia or hybrid mode and also provides better performance.
+(This part was later edited, please re-follow the instructions mentioned here)
+<br><b>- Enabling early kms for intel graphics</b> 
+<br>1. To enable the following, first open /etc/mkinitcpio.conf and add i915 to `MODULES=()`. It should now look like this `MODULES=(i915)`.
+<br>2. Run `mkinitpcio -P` to update initramfs.
