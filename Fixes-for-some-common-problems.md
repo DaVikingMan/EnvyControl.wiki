@@ -58,6 +58,7 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
 
 <b><h3>Input lag and fps not locked to refresh rate in some applications</h3></b>
 (This part was later edited, please re-follow the instructions mentioned here)
-<br><b>- Enabling early kms for intel graphics</b> 
+<br>
+- Enabling early kms for intel graphics</b> 
 <br>1. To enable the following, first open /etc/mkinitcpio.conf and add i915 to `MODULES=()`. It should now look like this `MODULES=(i915)`.
 <br>2. Run `mkinitpcio -P` to update initramfs.
