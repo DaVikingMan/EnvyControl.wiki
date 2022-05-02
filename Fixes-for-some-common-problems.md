@@ -62,3 +62,9 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
 - Enabling early kms for intel graphics</b> 
 <br>1. To enable the following, first open /etc/mkinitcpio.conf and add i915 to `MODULES=()`. It should now look like this `MODULES=(i915)`.
 <br>2. Run `mkinitpcio -P` to update initramfs.
+
+<h3>Nvidia gpu detected even though mode is set to integrated</h3>
+
+- The following issue is mainly caused due to systemd-udev. To check if the following is causing the issue, open a task inspection tool(like htop) to check the cpu usage and check if systemd-udevd is using or showing a high cpu usage. To fix the following, you can either:
+              <br>- Downgrade systemd
+              <br>- If the following still doesn't fix, either file a new issue or try to find the root of the problem(as described in `Black screen and white blinking cursor after reboot`). 
