@@ -68,3 +68,9 @@ Note : This only applies if you're using Xorg. If this issue with Wayland, open 
 - The following issue is mainly caused due to systemd-udev. To check if the following is causing the issue, open a task inspection tool(like htop) to check the cpu usage and check if systemd-udevd is using or showing a high cpu usage. To fix the following, you can either:
               <br>- Downgrade systemd
               <br>- If the following still doesn't fix, either file a new issue or try to find the root of the problem(as described in `Black screen and white blinking cursor after reboot`). 
+<h3>LightDM fails to start after switching modes</h3>
+
+- Original issue : https://github.com/geminis3/envycontrol/issues/38. Thanks to @lvctr for opening this issue and reporting the solution.
+<br>- This issue can be solved by the following:
+<br>          1. Set logind-check-graphical=true in /etc/lightdm/lightdm.conf.
+<br>          2. Reboot
